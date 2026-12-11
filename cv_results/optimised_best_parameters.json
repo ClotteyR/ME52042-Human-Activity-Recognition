@@ -1,0 +1,27 @@
+{
+  "B01": {
+    "classifier__n_neighbors": 21,
+    "classifier__weights": "distance"
+  },
+  "B02": {
+    "classifier__C": 0.1,
+    "classifier__kernel": "linear"
+  },
+  "B03": {
+    "classifier__max_depth": 15,
+    "classifier__min_samples_leaf": 5
+  },
+  "B04": {
+    "classifier__n_neighbors": 5,
+    "classifier__weights": "distance"
+  },
+  "B05": {
+    "classifier__C": 10,
+    "classifier__gamma": "scale",
+    "classifier__kernel": "rbf"
+  },
+  "B06": {
+    "classifier__max_depth": null,
+    "classifier__min_samples_leaf": 5
+  }
+}

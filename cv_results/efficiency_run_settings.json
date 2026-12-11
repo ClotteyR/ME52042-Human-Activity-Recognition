@@ -1,0 +1,73 @@
+{
+  "stage": 9,
+  "stage8_omitted": true,
+  "test_data_used": false,
+  "experiments": [
+    "D01",
+    "D02",
+    "D04",
+    "D05",
+    "D08"
+  ],
+  "hyperparameter_searches": 0,
+  "full_development_fits": 15,
+  "fit_repeats": 3,
+  "batch_repeats": 5,
+  "single_repeats": 3,
+  "batch_windows": 512,
+  "single_windows": 64,
+  "seed": 42,
+  "thread_limit": 1,
+  "thread_pools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\clott\\AI-ML-Lab\\.mlenv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+      "version": "0.3.34.106.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "filepath": "C:\\Users\\clott\\AI-ML-Lab\\.mlenv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\clott\\AI-ML-Lab\\.mlenv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "numpy_version": "2.5.4",
+  "pandas_version": "3.1.2",
+  "sklearn_version": "1.10.0",
+  "joblib_version": "1.6.0",
+  "array_sha256": {
+    "X_train_supplied": "428b8567de86b3ff09a7623ab0c24849cbf48173a46f5141963098c2611b5e6c",
+    "X_train_engineered": "5548b3c5d1f17c6092b082e987cc3b759e0e5427bcdb67d07b7215d5187128cc",
+    "y_train": "cd460b6d59620a9350dfe25d01f9a017eb036929d949029523b5ab612d90def1",
+    "subject_train": "67ee642e93b07afe660e5a3785db14ff6e65a0f6d9c66e0e253a49610c67506b"
+  },
+  "cv_splits_sha256": "a0f066aa53c66036c2d6dafe68049e6a1c4566ba11e1b72cd53a1a2010fbff3d",
+  "helper_sha256": "f0e1010ebde9d4bc4957f30e3ccf1b1bd00ff4aa40db2f074013a1be8aa27d94",
+  "stage7_parameters_sha256": "bba68f66f731ec93e455f768148887bbb829f3f6db1d7bf91efead7626f7b57e",
+  "stage7_summary_sha256": "202674419eb716d97439bf50784e9d8a258cd7b5382317b03668b190d7909568",
+  "stage7_settings_sha256": "03e8134a5ceddb7b2aeabf7b2a9b2fb7df7e631179552652257721f9a5a3a17e",
+  "workload_sha256": "cf7754afb5a6baf7e455ca96d954ebbb65e99ade41706b853e87edea841de03e",
+  "timing_protocol": "Full-development fit; warm inference; fixed in-sample development workload; no feature extraction, indexing, scoring or disk I/O; sequential wall-clock; single numerical thread; median over repeats/calls.",
+  "storage_protocol": "Array nbytes and in-memory uncompressed joblib protocol 5 serialized pipeline; not peak RAM or flash deployment size.",
+  "caveat": "CV scores reused from Stage 7, not measured on full-fit training predictions; timings are desktop feature-to-label costs, not sensor-to-label or target device latency. Sequential benchmark and thermal/background load may affect timing. No supplied extraction implementation available."
+}

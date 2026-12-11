@@ -1,0 +1,6 @@
+Experiment,Representation,Reduction,Kernel,C,Gamma setting,Extracted features,Full-development components,Input matrix bytes,Projected matrix bytes,Pipeline bytes,Support vectors,CV macro F1,CV macro F1 sample SD
+D01,Supplied,none,linear,0.1,not applicable,561,561,32995776,32995776,4144590,903,0.9370381800315247,0.03935835389906643
+D02,Supplied,pca95,linear,1.0,not applicable,561,102,32995776,5999232,1198734,797,0.9136072061259511,0.0441926816678325
+D04,Supplied,lda5,rbf,0.1,scale,561,5,32995776,294080,252142,1245,0.9509861929038547,0.02688620761278513
+D05,Engineered,none,rbf,10.0,scale,54,54,3176064,3176064,855294,1650,0.9125364575377883,0.047210854165737205
+D08,Engineered,lda5,rbf,0.1,0.01,54,5,3176064,294080,326654,2533,0.8946334455628584,0.05621789616994143

@@ -1,0 +1,83 @@
+{
+  "stage": 6,
+  "seed": 42,
+  "folds": 5,
+  "search_candidates": 56,
+  "search_cv_fits": 280,
+  "selected_oof_fits": 30,
+  "test_data_used": false,
+  "thread_limit": 1,
+  "grid_search_n_jobs": 1,
+  "fold_sd_ddof": 1,
+  "primary_metric": "mean CV macro F1",
+  "tie_rule": "first candidate in deterministic grid order",
+  "grids": {
+    "KNN": {
+      "classifier__n_neighbors": [
+        1,
+        3,
+        5,
+        11,
+        21
+      ],
+      "classifier__weights": [
+        "uniform",
+        "distance"
+      ]
+    },
+    "SVM": [
+      {
+        "classifier__kernel": [
+          "linear"
+        ],
+        "classifier__C": [
+          0.1,
+          1,
+          10
+        ]
+      },
+      {
+        "classifier__kernel": [
+          "rbf"
+        ],
+        "classifier__C": [
+          0.1,
+          1,
+          10
+        ],
+        "classifier__gamma": [
+          "scale",
+          0.01,
+          0.1
+        ]
+      }
+    ],
+    "RF": {
+      "classifier__max_depth": [
+        5,
+        15,
+        null
+      ],
+      "classifier__min_samples_leaf": [
+        1,
+        5
+      ]
+    }
+  },
+  "python_version": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "numpy_version": "2.5.4",
+  "pandas_version": "3.1.2",
+  "sklearn_version": "1.10.0",
+  "array_sha256": {
+    "X_train_supplied": "428b8567de86b3ff09a7623ab0c24849cbf48173a46f5141963098c2611b5e6c",
+    "X_train_engineered": "5548b3c5d1f17c6092b082e987cc3b759e0e5427bcdb67d07b7215d5187128cc",
+    "y_train": "cd460b6d59620a9350dfe25d01f9a017eb036929d949029523b5ab612d90def1",
+    "subject_train": "67ee642e93b07afe660e5a3785db14ff6e65a0f6d9c66e0e253a49610c67506b"
+  },
+  "cv_splits_sha256": "a0f066aa53c66036c2d6dafe68049e6a1c4566ba11e1b72cd53a1a2010fbff3d",
+  "helper_sha256": "f0e1010ebde9d4bc4957f30e3ccf1b1bd00ff4aa40db2f074013a1be8aa27d94",
+  "timing": "Selected model single-run pipeline fit/batch predict; excludes feature extraction; not deployment latency",
+  "caveat": "CV folds used for hyperparameter selection; final independent evaluation reserved."
+}
