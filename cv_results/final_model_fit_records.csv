@@ -1,5 +1,0 @@
-Experiment,Training windows,Training participants,Full-fit components,Support vectors,Model file,Model SHA256,Model bytes
-D01,7352,21,561,903,D01_final_svm.joblib,4428fc46b29ce22aa7c9ece3d8af03f41434a420f50475d44853496fba8f7723,4144590
-D02,7352,21,102,797,D02_final_svm.joblib,138347b347d0aa20f88f90916bc203a7f854ccc28d8a52a615c5a1d0d9c5b877,1198734
-D04,7352,21,5,1245,D04_final_svm.joblib,001971b51dd7d05490c74b3135cca13a0f5f18f39c5cd6c0a90eb5a18fdaf323,252142
-D05,7352,21,54,1650,D05_final_svm.joblib,f71b240c60188ce51c66be0670cbfef294d2868895c44de77867fa3ef01c4209,855294
